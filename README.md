@@ -1,6 +1,6 @@
 # OrbitRecall
 
-A spatial memory prototype for PICO. Watch the gold spheres, then repeat their order. The constellation spans three depth planes. A miss reveals the expected target and resets the sequence. Your longest cleared round stays on the device.
+A spatial memory prototype for PICO. Watch the gold spheres, then repeat their order. The constellation spans two depth planes. A miss reveals the expected target and resets the sequence. Your longest cleared round stays on the device.
 
 ## Desktop smoke test
 
